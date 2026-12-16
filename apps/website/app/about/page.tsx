@@ -36,11 +36,18 @@ const achievements = [
     title: 'Finalist - Jatayu Season 5',
     organization: 'Virtusa',
     year: '2026',
-    description:
-      'Sample achievement entry. Replace it with an award or milestone of your own.',
+    description:'Recognized among the Top 27 teams out of 3,500+ participating teams in Virtusa Jatayu Season 5 for developing an end to end Agentic Assessment and Proctoring Systems .',
   },
+
+    {
+    title: 'IIT PALS Innowah Challenge',
+    organization: 'IIT Madras',
+    year: '2024',
+    description: "Secured 2nd place among 400+ participating teams in the IIT PALS Innowah Challenge for developing an innovative Brake Pad Monitoring System, showcasing practical problem-solving and engineering innovation.",
+  },
+
   {
-    title: 'Selected for IIT Startup Incubation Program',
+    title: 'IIT Startup Incubation Program',
     organization: 'IIT Madras - Nirmaan',
     year: '2024',
     description:

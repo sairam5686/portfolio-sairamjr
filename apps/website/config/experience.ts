@@ -57,11 +57,11 @@ export const experiences: Experience[] = [
     positions: [
       {
         id: 'Virtusa',
-        title: 'Full stack',
+        title: 'Backend',
         employmentPeriod: { start: 'January(2026)', end:'july(2026)' },
         employmentType: 'Internship',
         description:
-          'Placeholder experience entry for preview. Replace with your real role before publishing.',
+          'Worked as a Backend Developer Intern at Virtusa, where I contributed to building an Agentic AI-powered Assessment and Proctoring Platform using FastAPI and Python. I developed core backend logic, optimized database operations, and implemented key assessment features to support secure and intelligent online evaluations.',
         icon: 'code',
         skills: [       
                  { name: 'React', image: '/tech-stack/react.svg' },
@@ -92,7 +92,7 @@ export const experiences: Experience[] = [
         employmentPeriod: { start: 'October(2024)', end: 'December(2024)' },
         employmentType: 'Internship',
         description:
-          'Placeholder experience entry for preview. Replace with your real role before publishing.',
+          'Worked as a Full Stack Developer Intern on a government project in the Power & Energy sector, developing an interactive web application using React.js to visualize electricity distribution across 12 districts and monitor real-time data from 880 feeders, improving grid performance insights by 35% and enabling 20% faster data-driven decision-making.',
         icon: 'code',
         skills: [
                  { name: 'React', image: '/tech-stack/react.svg' },
