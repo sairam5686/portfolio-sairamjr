@@ -1,0 +1,23 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      '@repo/design-system':
+        specifier: workspace:*
+        version: link:../../packages/design-system
+
+  ../..: {}
+
+  ../../packages/cli: {}
+
+  ../../packages/design-system: {}
+
+  ../../packages/mcp: {}
+
+  ../../packages/typescript-config: {}

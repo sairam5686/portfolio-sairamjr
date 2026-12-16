@@ -1,0 +1,207 @@
+'use client';
+
+import * as React from 'react';
+import { ArrowUpRight } from 'lucide-react';
+
+import { AnimatedTooltip } from '@/components/ui/animated-tooltip';
+import { cn } from '@/lib/utils';
+
+const technologyLogos = {
+  'Next.js': 'https://cdn.simpleicons.org/nextdotjs/000000',
+  React: 'https://cdn.simpleicons.org/react/61DAFB',
+  'Tailwind CSS': 'https://cdn.simpleicons.org/tailwindcss/06B6D4',
+  Motion: 'https://cdn.simpleicons.org/framer/0055FF',
+  TypeScript: 'https://cdn.simpleicons.org/typescript/3178C6',
+} as const;
+
+type ProjectTechnology = keyof typeof technologyLogos;
+
+type NotchedProjectCardCover =
+  | {
+      image: string;
+      imageAlt?: string;
+      video?: never;
+    }
+  | {
+      video: string;
+      image?: never;
+      imageAlt?: never;
+    };
+
+export type NotchedProjectCardProps = {
+  href: string;
+  title: string;
+  description?: string;
+  badge?: string;
+  tags?: readonly ProjectTechnology[];
+  screen?: { src: string; alt: string; className?: string };
+  dim?: number;
+  monochrome?: boolean;
+  surface?: string;
+  accent?: string;
+  accentForeground?: string;
+  className?: string;
+} & NotchedProjectCardCover;
+
+const DISC = 64;
+const BLOCK = 80;
+const FILLET = 28;
+
+export function NotchedProjectCard(props: NotchedProjectCardProps) {
+  const {
+    href,
+    title,
+    description,
+    badge,
+    tags = [],
+    screen,
+    monochrome = false,
+    surface = 'var(--color-background)',
+    accent,
+    accentForeground = '#0a0a0a',
+    className,
+  } = props;
+  const dim = props.dim ?? (screen ? 0.45 : 0);
+
+  const tone = monochrome
+    ? 'grayscale transition-[filter,scale] duration-500 group-hover:grayscale-0 group-focus-visible:grayscale-0'
+    : 'transition-[scale] duration-500';
+
+  return (
+    <a
+      href={href}
+      className={cn(
+        'group flex flex-col rounded-[28px] outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-4 focus-visible:ring-offset-background',
+        className
+      )}
+    >
+      <div className="relative">
+        <div className="relative aspect-[4/3] overflow-hidden rounded-[28px] bg-muted">
+          {props.video !== undefined ? (
+            <video
+              autoPlay
+              loop
+              muted
+              playsInline
+              preload="metadata"
+              aria-hidden="true"
+              className={cn('absolute inset-0 h-full w-full object-cover', tone)}
+            >
+              <source src={props.video} type="video/mp4" />
+            </video>
+          ) : (
+            <img
+              src={props.image}
+              alt={screen ? '' : (props.imageAlt ?? '')}
+              className={cn(
+                'absolute inset-0 h-full w-full object-cover',
+                tone,
+                !screen && 'group-hover:scale-[1.04]'
+              )}
+            />
+          )}
+          {dim > 0 && (
+            <div
+              aria-hidden
+              className="absolute inset-0"
+              style={{ backgroundColor: `rgb(0 0 0 / ${dim})` }}
+            />
+          )}
+          {screen && (
+            <img
+              src={screen.src}
+              alt={screen.alt}
+              className={cn(
+                'absolute right-0 bottom-0 w-[82%] origin-bottom-right drop-shadow-[0_18px_40px_rgba(0,0,0,0.5)] group-hover:scale-[1.07]',
+                tone,
+                screen.className
+              )}
+            />
+          )}
+          {badge && (
+            <div className="pointer-events-none absolute inset-x-0 top-0 flex justify-center pt-4">
+              <span className="rounded-full border border-white/40 bg-black/30 px-2.5 py-1 font-medium text-[11px] text-white backdrop-blur-md">
+                {badge}
+              </span>
+            </div>
+          )}
+        </div>
+
+        <div
+          aria-hidden
+          className="absolute right-0 bottom-0"
+          style={{
+            width: BLOCK,
+            height: BLOCK,
+            borderTopLeftRadius: BLOCK - DISC / 2,
+            background: surface,
+          }}
+        />
+        {[
+          { bottom: BLOCK, right: 0 },
+          { bottom: 0, right: BLOCK },
+        ].map((position, index) => (
+          <div
+            key={index}
+            aria-hidden
+            className="absolute"
+            style={{
+              ...position,
+              width: FILLET,
+              height: FILLET,
+              background: `radial-gradient(circle at top left, transparent ${FILLET - 0.5}px, ${surface} ${FILLET}px)`,
+            }}
+          />
+        ))}
+
+        <span
+          aria-hidden
+          className={cn(
+            'absolute right-0 bottom-0 flex items-center justify-center rounded-full bg-secondary text-secondary-foreground transition-[background-color,color,scale] duration-300 group-hover:scale-105',
+            accent
+              ? 'group-hover:bg-[var(--card-accent)] group-hover:text-[var(--card-accent-fg)]'
+              : 'group-hover:bg-primary group-hover:text-primary-foreground'
+          )}
+          style={
+            {
+              width: DISC,
+              height: DISC,
+              '--card-accent': accent,
+              '--card-accent-fg': accentForeground,
+            } as React.CSSProperties
+          }
+        >
+          <ArrowUpRight className="size-8 transition-transform duration-300 group-hover:rotate-45" />
+        </span>
+      </div>
+
+      <h2 className="mt-5 font-medium text-2xl tracking-tight text-foreground">
+        {title}
+      </h2>
+      {description && (
+        <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+          {description}
+        </p>
+      )}
+      {tags.length > 0 && (
+        <div
+          role="group"
+          aria-label={`${title} tech stack`}
+          className="mt-4 flex items-center"
+        >
+          <AnimatedTooltip
+            variant="compact"
+            items={tags.map((tag, id) => ({
+              id,
+              name: tag,
+              image: technologyLogos[tag],
+              imageClassName: 'border-border bg-white p-2 object-contain',
+            }))}
+          />
+        </div>
+      )}
+    </a>
+  );
+}
+
+export default NotchedProjectCard;
