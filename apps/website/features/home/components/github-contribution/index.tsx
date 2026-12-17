@@ -1,3 +1,5 @@
+import { type PhysicsTag, PhysicsTags } from '@/components/ui/physics-tags';
+
 const techGroups = [
   {
     name: 'Frontend',
@@ -36,43 +38,19 @@ const techGroups = [
       { name: 'GitHub Actions', logo: '/tech-stack/github-actions.svg' },
     ],
   },
-]
+];
+
+const technologies: PhysicsTag[] = techGroups.flatMap(({ technologies }) =>
+  technologies.map(({ name, logo }) => ({ name, icon: logo }))
+);
 
 export function GitHubContribution() {
   return (
     <div className="space-y-6">
       <h2 className="font-mono text-sm tracking-widest text-muted-foreground uppercase">
-        Tech stack and stats
+      Tech Stack
       </h2>
-      <div className="grid gap-x-8 gap-y-6 sm:grid-cols-2">
-        {techGroups.map(({ name, technologies }) => (
-          <div key={name} className="min-w-0 space-y-3">
-            <h3 className="font-mono text-xs tracking-wider text-muted-foreground uppercase">
-              {name}
-            </h3>
-            <ul className="flex flex-wrap gap-2">
-              {technologies.map(({ name: technology, logo }) => (
-                <li
-                  key={technology}
-                  className="flex items-center gap-2 rounded-lg border border-border/60 px-3 py-2"
-                >
-                  <span className="flex size-6 shrink-0 items-center justify-center rounded-md bg-white p-0.5">
-                    <img
-                      src={logo}
-                      alt=""
-                      aria-hidden="true"
-                      className="size-full object-contain"
-                    />
-                  </span>
-                  <span className="text-sm font-medium text-foreground">
-                    {technology}
-                  </span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        ))}
-      </div>
+      <PhysicsTags tags={technologies} />
     </div>
-  )
+  );
 }
