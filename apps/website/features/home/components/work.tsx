@@ -6,14 +6,14 @@ import { NotchedProjectCard } from '@/components/ui/notched-project-card';
 const featuredWork = [
   {
     title: 'Agentic AI Assessment and Proctoring System',
-    link : 'https://github.com/sairam5686/JatayuS5-TITANS' , 
+    href : 'https://github.com/sairam5686/JatayuS5-TITANS' , 
     description:"AI-powered assessment platform featuring secure examinations, automated evaluation with human-in-the-loop review, real-time proctoring, and Third Eye, a mobile-based monitoring system for enhanced exam security."
     ,video: 'https://res.cloudinary.com/dawfv3niz/video/upload/v1797943014/Proctoring_Assessment_Walkthrough_Video_Short_cjo8ni.mp4',
     tags: [ 'React', 'Tailwind CSS' , "TypeScript"  , "Python" , "FastAPI" , "MongoDB" , "WebRTC" , "Tensorflow" ] as const,
   },
   {
     title: 'Social Scheduler',
-    link : 'https://github.com/sairam5686/Media_Schedular' , 
+    href : 'https://github.com/sairam5686/Media_Schedular' , 
     description:
       'AI-powered social media scheduler with multi-platform post management, automated scheduling, performance tracking, AI-generated content, and content recommendations.',
     video: 'https://res.cloudinary.com/dawfv3niz/video/upload/v1797943039/Social_Scheduler_bze6ts.mp4',
@@ -41,7 +41,7 @@ export function Work() {
         {featuredWork.map((item) => (
           <NotchedProjectCard
             key={item.title}
-            href={item.link}
+            href={item.href}
             title={item.title}
             description={item.description}
             video={item.video}

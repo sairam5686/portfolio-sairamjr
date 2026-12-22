@@ -4,6 +4,7 @@ import * as React from 'react';
 import { ArrowUpRight } from 'lucide-react';
 
 import { AnimatedTooltip } from '@/components/ui/animated-tooltip';
+import { SilkBackground } from '@/components/ui/silk-background';
 import { cn } from '@/lib/utils';
 
 const technologyLogos = {
@@ -45,7 +46,7 @@ type NotchedProjectCardCover =
       video?: never;
     }
   | {
-      video: string;
+      video?: string | undefined;
       image?: never;
       imageAlt?: never;
     };
@@ -111,7 +112,7 @@ export function NotchedProjectCard(props: NotchedProjectCardProps) {
             >
               <source src={props.video} type="video/mp4" />
             </video>
-          ) : (
+          ) : props.image !== undefined ? (
             <img
               src={props.image}
               alt={screen ? '' : (props.imageAlt ?? '')}
@@ -121,6 +122,20 @@ export function NotchedProjectCard(props: NotchedProjectCardProps) {
                 !screen && 'group-hover:scale-[1.04]'
               )}
             />
+          ) : (
+            <div
+              aria-hidden="true"
+              className="absolute inset-0 overflow-hidden bg-gradient-to-br from-amber-950 via-orange-900 to-rose-950 text-zinc-900"
+            >
+              <SilkBackground />
+              <div className="relative flex h-full flex-col justify-between p-8 sm:p-10">
+                <div className="space-y-3">
+                  <p className="max-w-[18ch] text-3xl font-semibold leading-tight tracking-tight sm:text-4xl">
+                    {title}
+                  </p>
+                </div>
+              </div>
+            </div>
           )}
           {dim > 0 && (
             <div

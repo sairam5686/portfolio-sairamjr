@@ -14,22 +14,43 @@ export const metadata: Metadata = {
 };
 
 const projects = [
-  {
-    title: 'Hero Mobile Showcase',
-    href: '/craft/hero-mobile-showcase-light.mp4',
-    description:
-      'A responsive product showcase with a focused mobile layout and smooth, polished interactions.',
-    video: '/craft/hero-mobile-showcase-light.mp4',
-    techStack: ['Next.js', 'React', 'Tailwind CSS', 'Motion'] as const,
+   {
+    title: 'Agentic AI Assessment and Proctoring System',
+    href : 'https://github.com/sairam5686/JatayuS5-TITANS' , 
+    description:"AI-powered assessment platform featuring secure examinations, automated evaluation with human-in-the-loop review, real-time proctoring, and Third Eye, a mobile-based monitoring system for enhanced exam security."
+    ,video: 'https://res.cloudinary.com/dawfv3niz/video/upload/v1797943014/Proctoring_Assessment_Walkthrough_Video_Short_cjo8ni.mp4',
+    techStack: [ 'React', 'Tailwind CSS' , "TypeScript"  , "Python" , "FastAPI" , "MongoDB" , "WebRTC" , "Tensorflow" ] as const,
   },
   {
-    title: 'Models Carousel',
-    href: '/craft/models-carousel-light.mp4',
+    title: 'Social Scheduler',
+    href : 'https://github.com/sairam5686/Media_Schedular' , 
     description:
-      'An interactive carousel experience for browsing a visual collection across screen sizes.',
-    video: '/craft/models-carousel-light.mp4',
-    techStack: ['React', 'TypeScript', 'Tailwind CSS', 'Motion'] as const,
+      'AI-powered social media scheduler with multi-platform post management, automated scheduling, performance tracking, AI-generated content, and content recommendations.',
+    video: 'https://res.cloudinary.com/dawfv3niz/video/upload/v1797943039/Social_Scheduler_bze6ts.mp4',
+    techStack: ['React', 'TypeScript', 'Tailwind CSS',  "Python"  , "Flask" , "Postpeer"  , 'Grok' , 'MySQL' , "MongoDB"] as const,
   },
+  {
+    title: 'No-media Cover Demo',
+    href: '/',
+    description:
+      'Temporary demo card for previewing the warm cover used when a project has no video or image.',
+    techStack: [] as const,
+  },
+  {
+    title: 'No- Cover Demo',
+    href: '/',
+    description:
+      'Temporary demo card for previewing the warm cover used when a project has no video or image.',
+    techStack: [] as const,
+  },
+ 
+   {
+    title: ' Cover Demo',
+    href: '/',
+    description:
+      'Temporary demo card for previewing the warm cover used when a project has no video or image.',
+    techStack: [] as const,
+  }, 
 ];
 
 export default function ProjectPage() {
@@ -59,7 +80,7 @@ export default function ProjectPage() {
                   href={project.href}
                   title={project.title}
                   description={project.description}
-                  video={project.video}
+                  {...(project.video ? { video: project.video } : {})}
                   tags={project.techStack}
                   surface="var(--color-background)"
                 />
