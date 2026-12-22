@@ -30,15 +30,15 @@ const projects = [
     techStack: ['React', 'TypeScript', 'Tailwind CSS',  "Python"  , "Flask" , "Postpeer"  , 'Grok' , 'MySQL' , "MongoDB"] as const,
   },
   {
-    title: 'No-media Cover Demo',
-    href: '/',
+    title: 'Reactify',
+    href: 'https://github.com/sairam5686/Reactify',
     description:
       'Temporary demo card for previewing the warm cover used when a project has no video or image.',
-    techStack: [] as const,
+    techStack: ['React' , 'TypeScript' , 'Tailwind CSS' , 'Node.js' , 'Express' , 'Claude' , 'WebContainer'] as const,
   },
   {
-    title: 'No- Cover Demo',
-    href: '/',
+    title: 'Multiple Diseases Analyzer',
+    href: 'https://github.com/sairam5686/Multiple-disease-analyzer',
     description:
       'Temporary demo card for previewing the warm cover used when a project has no video or image.',
     techStack: [] as const,

@@ -34,6 +34,11 @@ const technologyLogos = {
   Tensorflow : '/tech-stack/TensorFlow.svg' , 
   Postpeer: '/tech-stack/Postpeer.png' , 
     Grok: '/tech-stack/grok.svg' , 
+  Openai: '/tech-stack/openai.svg'  ,
+  Claude: '/tech-stack/claude.svg'  ,  
+  WebContainer: '/tech-stack/Webcontainer.svg'
+
+
 
 } as const;
 
