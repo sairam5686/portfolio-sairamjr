@@ -30,6 +30,10 @@ const technologyLogos = {
   'Tailwind CSS': '/tech-stack/tailwind-css.svg',
   TypeScript: '/tech-stack/typescript.svg',
   WebRTC: '/tech-stack/webrtc-svgrepo-com.svg',
+  Tensorflow : '/tech-stack/TensorFlow.svg' , 
+  Postpeer: '/tech-stack/Postpeer.png' , 
+    Grok: '/tech-stack/grok.svg' , 
+
 } as const;
 
 type ProjectTechnology = keyof typeof technologyLogos;
@@ -213,7 +217,7 @@ export function NotchedProjectCard(props: NotchedProjectCardProps) {
               id,
               name: tag,
               image: technologyLogos[tag],
-              imageClassName: 'border-border bg-white p-2 object-contain',
+              imageClassName: 'border-border bg-background p-2 object-contain',
             }))}
           />
         </div>

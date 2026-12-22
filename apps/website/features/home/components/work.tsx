@@ -7,18 +7,17 @@ const featuredWork = [
   {
     title: 'Agentic AI Assessment and Proctoring System',
     link : 'https://github.com/sairam5686/JatayuS5-TITANS' , 
-    description:
-      'A responsive product showcase with a focused mobile layout and smooth, polished interactions.',
-    video: 'https://res.cloudinary.com/dawfv3niz/video/upload/v1797943014/Proctoring_Assessment_Walkthrough_Video_Short_cjo8ni.mp4',
-    tags: ['Next.js', 'React', 'Tailwind CSS', 'Motion'] as const,
+    description:"AI-powered assessment platform featuring secure examinations, automated evaluation with human-in-the-loop review, real-time proctoring, and Third Eye, a mobile-based monitoring system for enhanced exam security."
+    ,video: 'https://res.cloudinary.com/dawfv3niz/video/upload/v1797943014/Proctoring_Assessment_Walkthrough_Video_Short_cjo8ni.mp4',
+    tags: [ 'React', 'Tailwind CSS' , "TypeScript"  , "Python" , "FastAPI" , "MongoDB" , "WebRTC" , "Tensorflow" ] as const,
   },
   {
     title: 'Social Scheduler',
-    link : '' , 
+    link : 'https://github.com/sairam5686/Media_Schedular' , 
     description:
-      'An interactive carousel experience for browsing a visual collection across screen sizes.',
+      'AI-powered social media scheduler with multi-platform post management, automated scheduling, performance tracking, AI-generated content, and content recommendations.',
     video: 'https://res.cloudinary.com/dawfv3niz/video/upload/v1797943039/Social_Scheduler_bze6ts.mp4',
-    tags: ['React', 'TypeScript', 'Tailwind CSS', 'Motion'] as const,
+    tags: ['React', 'TypeScript', 'Tailwind CSS',  "Python"  , "Flask" , "Postpeer"  , 'Grok' , 'MySQL' , "MongoDB"] as const,
   },
 ];
 
