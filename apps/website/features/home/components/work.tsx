@@ -5,17 +5,19 @@ import { NotchedProjectCard } from '@/components/ui/notched-project-card';
 
 const featuredWork = [
   {
-    title: 'Hero Mobile Showcase',
+    title: 'Agentic AI Assessment and Proctoring System',
+    link : 'https://github.com/sairam5686/JatayuS5-TITANS' , 
     description:
       'A responsive product showcase with a focused mobile layout and smooth, polished interactions.',
-    video: '/craft/hero-mobile-showcase-light.mp4',
+    video: 'https://res.cloudinary.com/dawfv3niz/video/upload/v1797943014/Proctoring_Assessment_Walkthrough_Video_Short_cjo8ni.mp4',
     tags: ['Next.js', 'React', 'Tailwind CSS', 'Motion'] as const,
   },
   {
-    title: 'Models Carousel',
+    title: 'Social Scheduler',
+    link : '' , 
     description:
       'An interactive carousel experience for browsing a visual collection across screen sizes.',
-    video: '/craft/models-carousel-light.mp4',
+    video: 'https://res.cloudinary.com/dawfv3niz/video/upload/v1797943039/Social_Scheduler_bze6ts.mp4',
     tags: ['React', 'TypeScript', 'Tailwind CSS', 'Motion'] as const,
   },
 ];
@@ -40,7 +42,7 @@ export function Work() {
         {featuredWork.map((item) => (
           <NotchedProjectCard
             key={item.title}
-            href="/project"
+            href={item.link}
             title={item.title}
             description={item.description}
             video={item.video}

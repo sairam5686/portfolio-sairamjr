@@ -7,11 +7,29 @@ import { AnimatedTooltip } from '@/components/ui/animated-tooltip';
 import { cn } from '@/lib/utils';
 
 const technologyLogos = {
-  'Next.js': 'https://cdn.simpleicons.org/nextdotjs/000000',
-  React: 'https://cdn.simpleicons.org/react/61DAFB',
-  'Tailwind CSS': 'https://cdn.simpleicons.org/tailwindcss/06B6D4',
+  Accessibility: '/tech-stack/accessibility.svg',
+  CSS: '/tech-stack/css.svg',
+  'Design Systems': '/tech-stack/design-systems.svg',
+  Express: '/tech-stack/Express.svg',
+  FastAPI: '/tech-stack/fastapi.svg',
+  Flask: '/tech-stack/flask.svg',
+  GitHub: '/tech-stack/github.svg',
+  'GitHub Actions': '/tech-stack/github-actions.svg',
+  HTML: '/tech-stack/html.svg',
+  Java: '/tech-stack/java.svg',
+  JavaScript: '/tech-stack/javascript.svg',
+  MongoDB: '/tech-stack/mongodb.svg',
   Motion: 'https://cdn.simpleicons.org/framer/0055FF',
-  TypeScript: 'https://cdn.simpleicons.org/typescript/3178C6',
+  MySQL: '/tech-stack/mysql.svg',
+  'Next.js': '/tech-stack/next-js.svg',
+  'Node.js': '/tech-stack/node-js.svg',
+  NumPy: '/tech-stack/numpy.svg',
+  Pandas: '/tech-stack/pandas.svg',
+  Python: '/tech-stack/python.svg',
+  React: '/tech-stack/react.svg',
+  'Tailwind CSS': '/tech-stack/tailwind-css.svg',
+  TypeScript: '/tech-stack/typescript.svg',
+  WebRTC: '/tech-stack/webrtc-svgrepo-com.svg',
 } as const;
 
 type ProjectTechnology = keyof typeof technologyLogos;
