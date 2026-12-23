@@ -4,7 +4,7 @@ import { META_THEME_COLORS } from '@/config/site';
 import { useMetaColor } from '@/lib/hooks/use-meta-colors';
 import { type Variants, motion as m } from 'motion/react';
 import { useTheme } from 'next-themes';
-import { useCallback, useRef } from 'react';
+import { useCallback } from 'react';
 
 export default function ModeToggle() {
   const raysVariants = {
@@ -69,8 +69,6 @@ export default function ModeToggle() {
   const moonPath =
     'M70 49.5C70 60.8218 60.8218 70 49.5 70C38.1782 70 29 60.8218 29 49.5C29 38.1782 38.1782 29 49.5 29C39 45 49.5 59.5 70 49.5Z';
 
-  const buttonRef = useRef<HTMLDivElement | null>(null);
-
   const { resolvedTheme, setTheme } = useTheme();
 
   const theme = resolvedTheme === 'dark' ? 'dark' : 'light';
@@ -78,12 +76,12 @@ export default function ModeToggle() {
   const { setMetaColor } = useMetaColor();
 
   const switchTheme = useCallback(() => {
-    const currentTheme = resolvedTheme === "dark" ? "dark" : "light";
-    const newTheme = currentTheme === "dark" ? "light" : "dark";
+    const currentTheme = resolvedTheme === 'dark' ? 'dark' : 'light';
+    const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
 
     setTheme(newTheme);
     setMetaColor(
-      currentTheme === "dark"
+      currentTheme === 'dark'
         ? META_THEME_COLORS.light
         : META_THEME_COLORS.dark
     );
@@ -91,12 +89,16 @@ export default function ModeToggle() {
 
 
   return (
-    <div
-      ref={buttonRef}
+    <button
+      type="button"
+      aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`}
       className="flex h-full w-full items-center justify-center"
       onClick={() => {
-        if (!document.startViewTransition) switchTheme();
-        document.startViewTransition(switchTheme);
+        if (document.startViewTransition) {
+          document.startViewTransition(switchTheme);
+        } else {
+          switchTheme();
+        }
       }}
     >
       <m.svg
@@ -166,7 +168,7 @@ export default function ModeToggle() {
           }
         />
       </m.svg>
-    </div>
+    </button>
   );
 }
 

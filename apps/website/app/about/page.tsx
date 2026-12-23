@@ -51,7 +51,7 @@ const achievements = [
     organization: 'IIT Madras - Nirmaan',
     year: '2024',
     description:
-      'Our prototype was selected under the IIT Madras Lab to Market program, leading to an opportunity to be part of Nirmaan s pre-incubation ecosystem.',
+      'Our prototype on Brake Pad monitoring System was selected under the IIT Madras Lab to Market program, leading to an opportunity to be part of Nirmaan s pre-incubation ecosystem.',
   },
 ];
 

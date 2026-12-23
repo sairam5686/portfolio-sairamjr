@@ -68,8 +68,8 @@ export default function ProjectPage() {
                 Projects
               </h1>
               <p className="leading-relaxed text-foreground/70">
-                A selection of projects exploring thoughtful interfaces,
-                responsive experiences, and playful interactions.
+                My collection of projects showcasing my work, ideas, and
+                 the solutions I've built to solve real-world problems.
               </p>
             </div>
 

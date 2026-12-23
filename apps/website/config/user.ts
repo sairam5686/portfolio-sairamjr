@@ -44,7 +44,7 @@ const USER: User = {
   social: {
     twitter: '',
     github: 'https://github.com/sairam5686',
-    linkedin: 'www.linkedin.com/in/sairam-j-r',
+    linkedin: 'https://www.linkedin.com/in/sairam-j-r',
     bluesky: '',
   },
   flipSentences: [

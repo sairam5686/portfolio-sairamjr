@@ -6,19 +6,19 @@ const tracks: MusicTrack[] = [
   {
     src: '/music/Aeroplane.mp3',
     title: 'Aeroplane',
-    artist: 'Unknown artist',
+    artist: 'Sushin Shyam',
     artwork: '/music/aeroplane_poster.png',
   },
   {
     src: '/music/Radhimaa.mp3',
     title: 'Radhimaa',
-    artist: 'Unknown artist',
+    artist: 'Sai Abhyankkar',
     artwork: '/music/Radhima_poster.png',
   },
   {
     src: '/music/Unakke%20Nizhalaanen.mp3',
     title: 'Unakke Nizhalaanen',
-    artist: 'Unknown artist',
+    artist: 'Sushin Shyam',
     artwork: '/music/Unakke%20Nizhalaanen.png',
   },
 ];

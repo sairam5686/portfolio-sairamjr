@@ -70,8 +70,7 @@ export default async function Page() {
               </p>
               <p className="leading-relaxed">
               I work with frontend, backend, and AI technologies. 
-              I'm always learning new things, exploring ideas, and building projects
-               that solve real problems.
+              I enjoy learning, exploring new ideas, and building projects that solve real-world problems.
               </p>
             </div>
           </Section>

@@ -61,7 +61,7 @@ export const experiences: Experience[] = [
         employmentPeriod: { start: 'January(2026)', end:'july(2026)' },
         employmentType: 'Internship',
         description:
-          'Worked as a Backend Developer Intern at Virtusa, where I contributed to building an Agentic AI-powered Assessment and Proctoring Platform using FastAPI and Python. I developed core backend logic, optimized database operations, and implemented key assessment features to support secure and intelligent online evaluations.',
+          'Worked as a Backend Intern at Virtusa, where I contributed to building an Agentic AI-powered Assessment and Proctoring Platform using FastAPI and Python. I developed core backend logic, optimized database operations, and implemented key assessment features to support secure and intelligent online evaluations.',
         icon: 'code',
         skills: [       
                  { name: 'React', image: '/tech-stack/react.svg' },
@@ -82,7 +82,7 @@ export const experiences: Experience[] = [
   {
     id: 'Derelle-intern',
     companyName: 'Derelle Consulting Private Limited',
-    companyUrl: 'https://example.com',
+    companyUrl: '',
     city: 'Chennai',
     companyIcon: 'business',
     positions: [
@@ -92,7 +92,7 @@ export const experiences: Experience[] = [
         employmentPeriod: { start: 'October(2024)', end: 'December(2024)' },
         employmentType: 'Internship',
         description:
-          'Worked as a Full Stack Developer Intern on a government project in the Power & Energy sector, developing an interactive web application using React.js to visualize electricity distribution across 12 districts and monitor real-time data from 880 feeders, improving grid performance insights by 35% and enabling 20% faster data-driven decision-making.',
+          'Worked as a Full Stack Developer Intern on a government project in the Power & Energy sector, developing an interactive web application  to visualize electricity distribution across 12 districts and monitor real-time data from 880 feeders, improving grid performance insights by 35% and enabling 20% faster data-driven decision-making.',
         icon: 'code',
         skills: [
                  { name: 'React', image: '/tech-stack/react.svg' },

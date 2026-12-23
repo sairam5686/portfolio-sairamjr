@@ -21,7 +21,7 @@ export interface DockProps extends VariantProps<typeof dockVariants> {
 }
 
 const dockVariants = cva(
-  '-bottom-2 -translate-x-1/2 -translate-y-1/2 fixed left-1/2 z-10 flex h-[58px] w-auto transform items-end rounded-full border border-gray-200 bg-white px-2 shadow-[0_30px_60px_rgba(0,0,0,0.12)] dark:border-gray-800 dark:bg-neutral-900'
+  '-bottom-2 -translate-x-1/2 -translate-y-1/2 fixed left-1/2 z-10 flex h-[58px] w-auto transform items-end rounded-full border border-gray-200 bg-white px-1.5 shadow-[0_30px_60px_rgba(0,0,0,0.12)] sm:px-2 dark:border-gray-800 dark:bg-neutral-900'
 );
 
 const Dock = React.forwardRef<HTMLDivElement, DockProps>(
@@ -50,7 +50,7 @@ const Dock = React.forwardRef<HTMLDivElement, DockProps>(
         className={cn(dockVariants({ className }))}
       >
         <div className="-top-px -z-1 absolute h-px w-[95%] bg-linear-to-r from-transparent via-neutral-200 to-transparent opacity-20 dark:via-neutral-700 dark:to-transparent" />
-        <div className="flex w-full items-end gap-2 py-2 sm:h-[72px] sm:overflow-x-auto sm:overflow-y-hidden md:h-auto md:overflow-visible">
+        <div className="flex w-full items-end gap-0.5 py-2 sm:h-[72px] sm:gap-2 sm:overflow-x-auto sm:overflow-y-hidden md:h-auto md:overflow-visible">
           {renderChildren()}
         </div>
       </motion.footer>

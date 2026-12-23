@@ -22,11 +22,7 @@ export const DockConfig = {
         url: USER.social.linkedin,
         icon: Icons.linkedin,
       },
-      X: {
-        name: 'X',
-        url: USER.social.twitter,
-        icon: Icons.x,
-      },
+      
       email: {
         name: 'Send Email',
         url: `mailto:${USER.email}`,
