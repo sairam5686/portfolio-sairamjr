@@ -9,6 +9,7 @@ export default function NotFound() {
 
       <Info show={['time', 'screen']} />
       <Link href="/">
+      
         <Button variant="outline">Go Home</Button>
       </Link>
     </div>
