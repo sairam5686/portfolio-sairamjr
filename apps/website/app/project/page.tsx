@@ -33,24 +33,24 @@ const projects = [
     title: 'Reactify',
     href: 'https://github.com/sairam5686/Reactify',
     description:
-      'Temporary demo card for previewing the warm cover used when a project has no video or image.',
+      'AI-powered code/website generation platform that converts natural-language prompts into React and full-stack applications, featuring automated code generation, an interactive code editor, and live previews using WebContainers.',
     techStack: ['React' , 'TypeScript' , 'Tailwind CSS' , 'Node.js' , 'Express' , 'Claude' , 'WebContainer'] as const,
   },
   {
     title: 'Multiple Diseases Analyzer',
     href: 'https://github.com/sairam5686/Multiple-disease-analyzer',
     description:
-      'Temporary demo card for previewing the warm cover used when a project has no video or image.',
+      'Developed a machine learning-based disease prediction platform that analyzes multiple health conditions using trained models, with an interactive Streamlit interface and data visualizations for prediction insights',
     techStack: [] as const,
   },
- 
-   {
-    title: ' Cover Demo',
-    href: '/',
+  {
+    title: 'Aritcal Summerizer',
+    href: 'https://github.com/sairam5686/airizer',
     description:
-      'Temporary demo card for previewing the warm cover used when a project has no video or image.',
+      'Developed an AI-powered article summarization tool that extracts key information from articles and generates concise summaries, helping users quickly understand lengthy content.',
     techStack: [] as const,
-  }, 
+  } , 
+   
 ];
 
 export default function ProjectPage() {
