@@ -6,7 +6,6 @@ import type React from 'react';
 
 import '@repo/design-system/styles/globals.css';
 
-import DevTools from '@/components/dev-tools';
 import { MusicPlayerSidebar } from '@/components/music-player-sidebar';
 import Navigation from '@/components/navigation';
 import { META_THEME_COLORS } from '@/config/site';
@@ -101,7 +100,6 @@ export default async function RootLayout({
           >
             {children}
           </main>
-          <DevTools />
         </Providers>
       </body>
     </html>
