@@ -36,7 +36,11 @@ const technologyLogos = {
     Grok: '/tech-stack/grok.svg' , 
   Openai: '/tech-stack/openai.svg'  ,
   Claude: '/tech-stack/claude.svg'  ,  
-  WebContainer: '/tech-stack/Webcontainer.svg'
+  WebContainer: '/tech-stack/Webcontainer.svg' , 
+  Streamlit: '/tech-stack/Streamlit.svg' , 
+  "Scikit Learn": '/tech-stack/scikit-learn.svg' , 
+  "Rapid Api": '/tech-stack/Rapidapi.svg'
+
 
 
 

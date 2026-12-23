@@ -103,15 +103,30 @@ function hslToRgb(
   return [red + offset, green + offset, blue + offset];
 }
 
-function createWarmPalette() {
-  const hue = Math.random() * 38;
+const PALETTE_STYLES = [
+  // hue: [min, max], offsets: hue shift per colour, sat/light: per colour
+  { name: "warm",    hue: [0, 38],    offsets: [0, 3, 7, 14],     sat: [0.68, 0.74, 0.86, 0.92], light: [0.12, 0.29, 0.54, 0.64] },
+  { name: "ocean",   hue: [180, 220], offsets: [0, 5, 10, -15],   sat: [0.70, 0.75, 0.80, 0.85], light: [0.11, 0.28, 0.50, 0.68] },
+  { name: "forest",  hue: [85, 150],  offsets: [0, 6, -10, -30],  sat: [0.50, 0.55, 0.60, 0.70], light: [0.10, 0.25, 0.45, 0.65] },
+  { name: "sunset",  hue: [255, 290], offsets: [0, 40, 90, 130],  sat: [0.65, 0.70, 0.85, 0.95], light: [0.14, 0.34, 0.56, 0.66] },
+  { name: "neon",    hue: [0, 360],   offsets: [0, 0, 120, 180],  sat: [0.80, 0.90, 1.00, 1.00], light: [0.07, 0.20, 0.55, 0.60] },
+  { name: "pastel",  hue: [0, 360],   offsets: [0, 30, 60, 90],   sat: [0.45, 0.55, 0.65, 0.70], light: [0.35, 0.65, 0.78, 0.88] },
+  { name: "contrast",hue: [0, 360],   offsets: [0, 10, 180, 190], sat: [0.60, 0.70, 0.85, 0.90], light: [0.12, 0.30, 0.54, 0.68] },
+  { name: "mono",    hue: [0, 360],   offsets: [0, 0, 0, 0],      sat: [0.40, 0.55, 0.70, 0.80], light: [0.10, 0.28, 0.52, 0.76] },
+];
 
-  return [
-    hslToRgb(hue, 0.68, 0.12),
-    hslToRgb(hue + 3, 0.74, 0.29),
-    hslToRgb(hue + 7, 0.86, 0.54),
-    hslToRgb(hue + 14, 0.92, 0.64),
-  ];
+function createWarmPalette(styleName?: string) {
+  const style =
+    PALETTE_STYLES.find((s) => s.name === styleName) ??
+    PALETTE_STYLES[Math.floor(Math.random() * PALETTE_STYLES.length)];
+
+  const [min, max] = style.hue;
+  const baseHue = min + Math.random() * (max - min);
+
+  return style.offsets.map((offset, i) => {
+    const hue = (baseHue + offset + 360) % 360; // keep within 0–360
+    return hslToRgb(hue, style.sat[i], style.light[i]);
+  });
 }
 
 export function SilkBackground({

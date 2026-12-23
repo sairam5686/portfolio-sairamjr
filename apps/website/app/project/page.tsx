@@ -41,14 +41,14 @@ const projects = [
     href: 'https://github.com/sairam5686/Multiple-disease-analyzer',
     description:
       'Developed a machine learning-based disease prediction platform that analyzes multiple health conditions using trained models, with an interactive Streamlit interface and data visualizations for prediction insights',
-    techStack: [] as const,
+    techStack: ["Python" , "NumPy" , "Pandas" , "Streamlit" , "Scikit Learn" ] as const,
   },
   {
     title: 'Aritcal Summerizer',
     href: 'https://github.com/sairam5686/airizer',
     description:
       'Developed an AI-powered article summarization tool that extracts key information from articles and generates concise summaries, helping users quickly understand lengthy content.',
-    techStack: [] as const,
+    techStack: [ 'React' , "JavaScript", "Node.js" , 'Claude' , 'Rapid Api'] as const,
   } , 
    
 ];
