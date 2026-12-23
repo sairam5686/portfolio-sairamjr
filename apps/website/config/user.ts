@@ -32,7 +32,9 @@ const USER: User = {
   lastName: '',
   name: 'Sairam',
   email: 'jrsairam5686@gmail.com',
-  domain: 'portfolio-ruixens-projects.vercel.app',
+  domain: process.env.NEXT_PUBLIC_SITE_URL
+    ? new URL(process.env.NEXT_PUBLIC_SITE_URL).host
+    : 'localhost:6969',
   jobTitle: 'Software Developer',
   username: 'Sairam',
   tagline: 'Sairam — Crafting tools people actually want to use',

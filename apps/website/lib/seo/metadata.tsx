@@ -7,15 +7,14 @@ type MetadataGenerator = Omit<Metadata, 'description' | 'title'> & {
   image?: string;
 };
 
-const applicationName = 'Ruixen';
+const applicationName = 'Sairam';
 const author: Metadata['authors'] = {
-  name: 'Ruixen',
-  url: 'https://portfolio-ruixens-projects.vercel.app/',
+  name: 'Sairam',
+  url: 'https://github.com/sairam5686',
 };
-const publisher = 'Ruixen';
-const twitterHandle = '@ruixen_ui';
-const protocol = process.env.NODE_ENV === 'production' ? 'https' : 'http';
-const productionUrl = 'https://portfolio-ruixens-projects.vercel.app/';
+const publisher = 'Sairam';
+const twitterHandle = '';
+const productionUrl = process.env.NEXT_PUBLIC_SITE_URL;
 
 export const createMetadata = ({
   title,
@@ -29,7 +28,7 @@ export const createMetadata = ({
     description,
     applicationName,
     metadataBase: productionUrl
-      ? new URL(`${protocol}://${productionUrl}`)
+      ? new URL(productionUrl)
       : undefined,
     authors: [author],
     creator: author.name,
@@ -51,7 +50,7 @@ export const createMetadata = ({
     publisher,
     twitter: {
       card: 'summary_large_image',
-      creator: twitterHandle,
+      creator: twitterHandle || undefined,
     },
   };
 
