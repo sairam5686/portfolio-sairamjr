@@ -8,6 +8,7 @@ import { memo, useEffect, useMemo, useState } from 'react';
 import Balancer from 'react-wrap-balancer';
 
 import { Button } from '@repo/design-system/components/ui/button';
+import ModeToggle from '@/components/navigation/dock/mode-toggle';
 import { MOBILE_SCROLL_THRESHOLD, SCROLL_AREA_ID } from '@/config/site';
 
 const MobileDrawer = dynamic(() =>
@@ -105,6 +106,9 @@ export const FloatingHeader = memo(
                 )}
                 {title && memoizedBalancer}
               </div>
+            </div>
+            <div className="flex size-9 shrink-0 items-center justify-center">
+              <ModeToggle />
             </div>
           </div>
         </div>

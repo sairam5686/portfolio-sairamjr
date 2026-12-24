@@ -380,7 +380,7 @@ export function CardFanCarousel({ cards }: { cards: GalleryCard[] }) {
               />
             );
             const className =
-              'absolute left-1/2 top-1/2 h-[clamp(9rem,25vw,21rem)] w-[clamp(6.5rem,18vw,15rem)] overflow-hidden rounded-xl border border-foreground/10 bg-muted opacity-0 shadow-2xl outline-none focus-visible:ring-2 focus-visible:ring-ring';
+              'absolute left-1/2 top-1/2 h-[clamp(13rem,58vw,20rem)] w-[clamp(9rem,40vw,15rem)] overflow-hidden rounded-xl border border-foreground/10 bg-muted opacity-0 shadow-2xl outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-[clamp(9rem,25vw,21rem)] sm:w-[clamp(6.5rem,18vw,15rem)]';
 
             return (
               <div

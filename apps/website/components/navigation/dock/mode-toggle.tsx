@@ -92,7 +92,7 @@ export default function ModeToggle() {
     <button
       type="button"
       aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`}
-      className="flex h-full w-full items-center justify-center"
+      className="flex h-full w-full items-center justify-center rounded-md transition-colors hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
       onClick={() => {
         if (document.startViewTransition) {
           document.startViewTransition(switchTheme);
